@@ -1,0 +1,33 @@
+All Plagin Use For This Project
+
+
+// LightBox Popup Image 
+
+npm install yet-another-react-lightbox
+
+import Lightbox from "yet-another-react-lightbox";
+import "yet-another-react-lightbox/styles.css";
+import "yet-another-react-lightbox/plugins/thumbnails.css";
+import { Zoom, Thumbnails } from "yet-another-react-lightbox/plugins";
+
+
+// Countup
+npm install react-countup
+
+// React Icon
+npm install @iconify/react
+
+// Remix Icon
+npm install remixicon
+
+// Bootstrap Icon
+npm install bootstrap-icons
+
+// Swiper Slider
+npm install swiper
+
+// Scrolling Animation
+npm install framer-motion
+
+//All Icon CMD
+npm install remixicon react-icons @fortawesome/react-fontawesome @fortawesome/free-brands-svg-icons
